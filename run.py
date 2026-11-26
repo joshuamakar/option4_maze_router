@@ -98,7 +98,7 @@ def is_legal_move(grid, x_old, x_next, y_old, y_next,layer_old, layer_next, used
         return False
     return True
 
-def dijkstra(grid, tree):
+def dijkstra(grid, tree,forbidden):
 
    
    
@@ -106,7 +106,7 @@ def dijkstra(grid, tree):
    
    priority_queue = [] #priority queue
    distance = {} # distance dictinooary 
-   used= set()
+   used= forbidden
    possible_moves_layer_1 = [(1, 0, 1), (-1, 0, 1), (0, 0, 2)] # possible moves for layer 1
    possible_moves_layer_2 = [(0, 1, 2), (0, -1, 2), (0, 0, 1), (0, 0, 3)] # possible moves for layer 2
    possible_moves_layer_3 = [(1, 0, 3), (-1, 0, 3), (0, 0, 2)] # possible moves for layer 3
@@ -207,33 +207,46 @@ def traceback(target,tree,grid,distance):
         return path              
 
 
+def route_all(grid):
+    nets=grid["nets"]
+    routes=[]
+    for net in nets:
+        pins=net["pins"]
+        branches=[]
+        tree={pins[0]}
+        
+
+        
+        for i in range(1,len(pins)):
+            pin=pins[i]
+            forbidden=set(pins[i+1:])
+            distance=dijkstra(grid,tree,forbidden)
+
+            branch=traceback(pin,tree,grid,distance)
+            branches.append(branch)
+            tree.update(branch)
+        routes.append({"name": net["name"],"branches": branches})
+
+    return routes
+
+
+
+
+
+        
 
 
 
 
 
 def main():
-    grid = parse_input("tests/maze/visible/open.txt")
-    tree = {(1, 1, 1)}
-    dist = dijkstra(grid, tree)
-    print(dist[(6, 4, 1)])
-    path = traceback((6, 4, 1), tree, grid, dist)
-    print(path)
+    if len(sys.argv) != 3 or sys.argv[1] != "route":
+        raise SystemExit("Usage: python3 run.py route FILE")
 
+    grid = parse_input(sys.argv[2])
+    routes = route_all(grid)
+    print(format_routes(routes), end="")
 
-    # if len(sys.argv) != 3 or sys.argv[1] != "route":
-    #     raise SystemExit("Usage: python3 run.py route FILE")
-
-    # filename = sys.argv[2]
-
-    # # Step 1: Read the input file
-    # grid = parse_input(filename)
-
-    # # Step 2: Route all nets (you implement this function)
-    # routes = route_all_nets(grid)
-
-    # # Step 3: Print the output
-    # print(format_routes(routes), end="")
 
 
 if __name__ == "__main__":
