@@ -1,0 +1,33 @@
+CSCE 3304 Digital Design II: Project 2 - Fall 2026
+Option 4: Maze router (Lee), three layers (individual)
+
+Read CSCE3304_Project_Option4_maze.pdf (or .md): the rules for every option, then your option.
+
+Contents
+  CSCE3304_Project_Option4_maze.md   the handout (figures embedded; copies in figures/)
+  CSCE3304_Project_Option4_maze.pdf  the same handout as a PDF
+  grade.py                           the grader, public cases only
+  tests/maze/visible/                public inputs
+  tests/maze/expected/               expected outputs and bounds for the public cases
+  tests/manifest.json                the public cases the grader runs
+
+Your repository: a private GitHub repository with the instructor (GitHub user shalan) added
+as a collaborator, and run.py at the top level.
+
+Check your work (python3 3.10 or later)
+  python3 grade.py maze --sub /path/to/your/repo                everything (the final submission)
+  python3 grade.py maze --sub /path/to/your/repo --only core    the core cases (the intermediate checkpoint)
+
+Dates
+  Thu Nov 26, 23:59         intermediate checkpoint: the core cases pass, and you have been committing
+  Sat Dec 5, 23:59          final submission: code, slides.pdf (20-30 slides) and presentation.pdf
+  Sun Dec 6 and Wed Dec 9   10-minute presentations in class, with demo results
+  after the presentations   a short interview with each student on their code
+
+This package runs 3 public core cases and 3 public full cases (draw included).
+Your grade also uses hidden cases, the slides and presentation, your GitHub history and
+the interview; see the handout for the weights.
+
+Your slides must include an alternatives study: research at least three published approaches
+and implement and compare at least two alternatives (see "Alternatives study" in the handout).
+Put that code in experiments/ in your repository; the grader runs only run.py.
