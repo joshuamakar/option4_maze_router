@@ -1,6 +1,6 @@
 
 import heapq
-
+import sys
 
 def parse_input(filename):
     width = None
@@ -146,28 +146,6 @@ def dijkstra(grid, tree):
 
 
 
-
-
-
-    
-           
-               
-
-
-
-               
-
-           
-
-
-
-
-       
-
-
-
-
-
 def format_routes(routes):
     lines = []
 
@@ -200,5 +178,63 @@ def format_routes(routes):
 
     return "\n".join(lines) + "\n"
 
+def traceback(target,tree,grid,distance):
+        x,y,layer=target
+        path=[]
+        path.append(target)
+        neighbors=[(0,1,0),(1,0,0),(0,-1,0),(-1,0,0),(0,0,1),(0,0,-1)]
+        while((x,y,layer) not in tree):
+          for i in range(6):
+            if (i>3):
+                move_cost=grid["via_cost"]
+            else:
+                move_cost=1
+            current_x= x+neighbors[i][0]
+            current_y= y+neighbors[i][1]
+            current_layer= layer+neighbors[i][2]   
+            current_neighbor=(current_x,current_y,current_layer)
+            if not (0<=current_x<grid["width"] and 0<=current_y<grid["height"] and 1<=current_layer<=3 and is_legal_move(grid, current_x, x, current_y, y,current_layer, layer, set())):
+               
+                continue
+            if(distance.get(current_neighbor,float("inf"))+move_cost==distance[(x,y,layer)]):
+               path.append(current_neighbor)
+               x,y,layer=current_neighbor
+               break
+          else:
+               raise RuntimeError("No valid traceback predecessor")
+               
+        path.reverse()
+        return path              
 
 
+
+
+
+
+
+def main():
+    grid = parse_input("tests/maze/visible/open.txt")
+    tree = {(1, 1, 1)}
+    dist = dijkstra(grid, tree)
+    print(dist[(6, 4, 1)])
+    path = traceback((6, 4, 1), tree, grid, dist)
+    print(path)
+
+
+    # if len(sys.argv) != 3 or sys.argv[1] != "route":
+    #     raise SystemExit("Usage: python3 run.py route FILE")
+
+    # filename = sys.argv[2]
+
+    # # Step 1: Read the input file
+    # grid = parse_input(filename)
+
+    # # Step 2: Route all nets (you implement this function)
+    # routes = route_all_nets(grid)
+
+    # # Step 3: Print the output
+    # print(format_routes(routes), end="")
+
+
+if __name__ == "__main__":
+    main()
