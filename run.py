@@ -1,4 +1,7 @@
 
+import heapq
+
+
 def parse_input(filename):
     width = None
     height = None
@@ -95,9 +98,72 @@ def is_legal_move(grid, x_old, x_next, y_old, y_next,layer_old, layer_next, used
         return False
     return True
 
-def dijkstra(grid, start, end):
-    # Placeholder for Dijkstra's algorithm implementation
-    pass
+def dijkstra(grid, tree):
+
+   
+   
+
+   
+   priority_queue = [] #priority queue
+   distance = {} # distance dictinooary 
+   used= set()
+   possible_moves_layer_1 = [(1, 0, 1), (-1, 0, 1), (0, 0, 2)] # possible moves for layer 1
+   possible_moves_layer_2 = [(0, 1, 2), (0, -1, 2), (0, 0, 1), (0, 0, 3)] # possible moves for layer 2
+   possible_moves_layer_3 = [(1, 0, 3), (-1, 0, 3), (0, 0, 2)] # possible moves for layer 3
+   for (x, y, layer) in tree:
+    heapq.heappush(priority_queue, (0, x, y, layer))
+    distance[(x, y, layer)] = 0 
+
+   while priority_queue:
+       (cost, x, y, layer) = heapq.heappop(priority_queue)
+       if(distance.get((x,y,layer))<cost):
+           continue
+
+       if layer==1:
+            possible_moves = possible_moves_layer_1
+       elif layer==2:
+            possible_moves = possible_moves_layer_2
+       elif layer==3:
+            possible_moves = possible_moves_layer_3
+
+       for dx,dy,layer_new in possible_moves:
+
+           x_new=x+dx
+           y_new=y+dy
+           if not (is_legal_move(grid,x,x_new,y,y_new,layer,layer_new,used)):
+               continue
+           if (layer!=layer_new):
+               newcost=cost+grid["via_cost"]
+           else:
+               newcost=cost+1
+
+           if(newcost<distance.get((x_new,y_new,layer_new),float("inf"))):
+                distance[(x_new, y_new, layer_new)]=newcost
+                heapq.heappush(priority_queue, (newcost, x_new, y_new, layer_new))
+
+   return distance               
+
+
+
+
+
+
+
+    
+           
+               
+
+
+
+               
+
+           
+
+
+
+
+       
+
 
 
 
@@ -133,3 +199,6 @@ def format_routes(routes):
         lines.append(f"WL {wl} VIAS {vias}")
 
     return "\n".join(lines) + "\n"
+
+
+
