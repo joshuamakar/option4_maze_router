@@ -70,16 +70,16 @@ def parse_input(filename):
 
 def preferred_direction(layer):# layer 1 we can go east and west, layer 2 we can go north and south, layer 3 we can east and west
     if layer == 1 or layer == 3:
-        return [(1, 0), (-1, 0)]  # East and West
+        return [(1, 0), (-1, 0)]  
     elif layer == 2:
-        return [(0, 1), (0, -1)]  # North and South
+        return [(0, 1), (0, -1)] 
     else:
         raise ValueError(f"Invalid layer: {layer}")
 
 
 
 
-def is_legal_move(grid, x_old, x_next, y_old, y_next,layer_old, layer_next, used):
+def is_legal_move(grid, x_old, x_next, y_old, y_next,layer_old, layer_next, used,via_from_1_to_2,via_from_2_to_3):
 
 
     if layer_next not in (1, 2, 3):
@@ -96,9 +96,18 @@ def is_legal_move(grid, x_old, x_next, y_old, y_next,layer_old, layer_next, used
         return False
     if abs(layer_old - layer_next) > 1:
         return False
+    if abs(layer_next-layer_old)==1:
+        if max(layer_old,layer_next)==2:
+            vias_to_check=via_from_1_to_2
+        else:
+            vias_to_check=via_from_2_to_3    
+        for x,y in vias_to_check:
+            if abs(x_next-x)<=1 and abs(y_next-y)<=1:
+                return False
+
     return True
 
-def dijkstra(grid, tree,forbidden):
+def dijkstra(grid, tree,forbidden,via_from_1_to_2,via_from_2_to_3):
 
    
    
@@ -130,7 +139,7 @@ def dijkstra(grid, tree,forbidden):
 
            x_new=x+dx
            y_new=y+dy
-           if not (is_legal_move(grid,x,x_new,y,y_new,layer,layer_new,used)):
+           if not (is_legal_move(grid,x,x_new,y,y_new,layer,layer_new,used,via_from_1_to_2,via_from_2_to_3)):
                continue
            if (layer!=layer_new):
                newcost=cost+grid["via_cost"]
@@ -178,7 +187,7 @@ def format_routes(routes):
 
     return "\n".join(lines) + "\n"
 
-def traceback(target,tree,grid,distance):
+def traceback(target,tree,grid,distance,via_from_1_to_2,via_from_2_to_3):
         x,y,layer=target
         path=[]
         path.append(target)
@@ -193,7 +202,7 @@ def traceback(target,tree,grid,distance):
             current_y= y+neighbors[i][1]
             current_layer= layer+neighbors[i][2]   
             current_neighbor=(current_x,current_y,current_layer)
-            if not (0<=current_x<grid["width"] and 0<=current_y<grid["height"] and 1<=current_layer<=3 and is_legal_move(grid, current_x, x, current_y, y,current_layer, layer, set())):
+            if not (0<=current_x<grid["width"] and 0<=current_y<grid["height"] and 1<=current_layer<=3 and is_legal_move(grid, current_x, x, current_y, y,current_layer, layer, set(),via_from_1_to_2,via_from_2_to_3)):
                
                 continue
             if(distance.get(current_neighbor,float("inf"))+move_cost==distance[(x,y,layer)]):
@@ -209,23 +218,54 @@ def traceback(target,tree,grid,distance):
 
 def route_all(grid):
     nets=grid["nets"]
+    occupied=set()
+
+    all_pins={}
+
+    for net in nets:
+        name =net["name"]
+        pins=net["pins"]
+        all_pins[name]=set(pins)
+
+    via_from_1_to_2=set()
+    via_from_2_to_3=set()  
+
+
+
     routes=[]
     for net in nets:
         pins=net["pins"]
         branches=[]
         tree={pins[0]}
+
+        other_net_pins=set()
+        for name in all_pins:
+            if name !=net["name"]:
+                other_net_pins.update(all_pins[name])
+        
         
 
         
         for i in range(1,len(pins)):
             pin=pins[i]
-            forbidden=set(pins[i+1:])
-            distance=dijkstra(grid,tree,forbidden)
-
-            branch=traceback(pin,tree,grid,distance)
+            forbidden=set(pins[i+1:])|occupied|other_net_pins
+            distance=dijkstra(grid,tree,forbidden,via_from_1_to_2,via_from_2_to_3)
+            if pin not in distance:
+                raise RuntimeError(f"Cannot Reach Pin{pin} in net {net['name']}")
+            branch=traceback(pin,tree,grid,distance,via_from_1_to_2,via_from_2_to_3)
             branches.append(branch)
             tree.update(branch)
+        occupied.update(tree)
         routes.append({"name": net["name"],"branches": branches})
+        for branch in branches: 
+            for p1,p2 in zip(branch, branch[1:]):
+                if abs(p1[2] - p2[2]) ==1:
+                    if (max(p1[2],p2[2])==3):
+                        via_from_2_to_3.add((p1[0],p1[1]))
+                    else:
+                        via_from_1_to_2.add((p1[0],p1[1]))    
+
+
 
     return routes
 
