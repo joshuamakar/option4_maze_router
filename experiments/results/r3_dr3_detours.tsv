@@ -1,0 +1,8 @@
+net	branch	cost_without_DR3	cost_with_DR3	added	kind	nearby_vias_xy
+N2	3	21	21	0	same cost, different via position/path	[(5, 6), (5, 7), (5, 8), (11, 6)]
+N4	1	10	14	4	detour	[(11, 6), (13, 5)]
+N4	2	10	10	0	same cost, different via position/path	[(11, 6), (13, 5)]
+N5	1	12	24	12	detour	[(9, 4), (13, 3), (13, 4), (13, 5), (15, 4)]
+N6	2	12	20	8	detour	[(2, 5), (2, 7), (5, 6), (5, 7), (7, 4)]
+N8	1	21	31	10	detour	[(5, 0), (5, 6), (5, 7), (5, 8), (5, 10), (7, 0), (7, 4), (7, 6), (7, 7), (13, 10)]
+N9	1	17	23	6	detour	[(2, 7), (5, 7), (5, 8), (5, 10)]
