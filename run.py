@@ -314,8 +314,14 @@ def route_all(grid):
 
 
 def main():
+    if len(sys.argv) == 4 and sys.argv[1] == "draw":
+        import os
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from option4_maze.draw import draw_svg
+        print(draw_svg(sys.argv[2], sys.argv[3]), end="")
+        return
     if len(sys.argv) != 3 or sys.argv[1] != "route":
-        raise SystemExit("Usage: python3 run.py route FILE")
+        raise SystemExit("Usage: python3 run.py route FILE | python3 run.py draw FILE ROUTES")
 
     grid = parse_input(sys.argv[2])
     routes = route_all(grid)
