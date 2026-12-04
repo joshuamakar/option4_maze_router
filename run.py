@@ -282,7 +282,11 @@ def route_all(grid):
                     "name": net["name"],
                     "branches": routes[net["name"]]
                     })
+            number_of_rip_ups=i-1    
+            
+            print(f"Number of rip ups: {number_of_rip_ups}", file=sys.stderr)
 
+            print("Successful order:"," ".join(net["name"] for net in order),file=sys.stderr) #ai helped with this fromat for the grader
             return result
              
         else:
@@ -317,7 +321,7 @@ def main():
     if len(sys.argv) == 4 and sys.argv[1] == "draw":
         import os
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        from option4_maze.draw import draw_svg
+        from draw import draw_svg
         print(draw_svg(sys.argv[2], sys.argv[3]), end="")
         return
     if len(sys.argv) != 3 or sys.argv[1] != "route":
