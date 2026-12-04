@@ -216,8 +216,8 @@ def traceback(target,tree,grid,distance,via_from_1_to_2,via_from_2_to_3):
         return path              
 
 
-def route_all(grid):
-    nets=grid["nets"]
+def route_in_order(grid,order):
+    nets=order
     occupied=set()
 
     all_pins={}
@@ -232,7 +232,7 @@ def route_all(grid):
 
 
 
-    routes=[]
+    routes={}
     for net in nets:
         pins=net["pins"]
         branches=[]
@@ -251,12 +251,12 @@ def route_all(grid):
             forbidden=set(pins[i+1:])|occupied|other_net_pins
             distance=dijkstra(grid,tree,forbidden,via_from_1_to_2,via_from_2_to_3)
             if pin not in distance:
-                raise RuntimeError(f"Cannot Reach Pin{pin} in net {net['name']}")
+                return None, net["name"]
             branch=traceback(pin,tree,grid,distance,via_from_1_to_2,via_from_2_to_3)
             branches.append(branch)
             tree.update(branch)
         occupied.update(tree)
-        routes.append({"name": net["name"],"branches": branches})
+        routes[net["name"]]=branches
         for branch in branches: 
             for p1,p2 in zip(branch, branch[1:]):
                 if abs(p1[2] - p2[2]) ==1:
@@ -267,7 +267,41 @@ def route_all(grid):
 
 
 
-    return routes
+    return routes,None
+
+
+def route_all(grid):
+    order=list(grid["nets"])
+    for i in range(1,100):
+        routes,name_of_net=route_in_order(grid,order)
+        if name_of_net is None :
+            result = []
+
+            for net in grid["nets"]:
+                result.append({
+                    "name": net["name"],
+                    "branches": routes[net["name"]]
+                    })
+
+            return result
+             
+        else:
+            for j in range(len(order)):
+                if order[j]["name"]==name_of_net: 
+                  net=order.pop(j)
+                  if j!=0:
+                    order.insert(0,net)
+                  else :
+                    order.append(net) 
+                  break  
+
+    raise RuntimeError ("Routing falied after 99 attemps")
+
+
+
+
+    
+    
 
 
 
