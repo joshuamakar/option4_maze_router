@@ -1,0 +1,4 @@
+Linux-6.8.0-149-generic-x86_64-with-glibc2.35
+Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz
+2 logical CPUs
+Python 3.10.12

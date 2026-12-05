@@ -40,7 +40,8 @@ python3 experiments/gen_grids.py SIZE NETS SEED > grid.txt
 | R4 | Report 4: grid points labelled per branch, Dijkstra vs A* | `r4_labelled_per_branch.tsv`, `r4_labelled.png` |
 | ALT | Alternatives on the public cases: 3 searches x 3 first net orders x 3 pin orders | `alt_public_cases.tsv` |
 | TIE | Every one of the 720 net orders of `multi.txt`: how many route all nets, with the Lee traceback vs A*'s own parent-pointer paths | `tiebreak_multi_all_orders.tsv` |
-| SCALE | Random N x N grids (N = 10 ... 64, N/3 nets, 3 seeds): labelled points and time, Dijkstra vs A* | `scaling.tsv`, `scaling.png` |
+| SCALE | Random N x N grids (N = 10 ... 64, N/3 nets, 3 seeds): effort (labelled points, time) of Dijkstra vs A*, and quality (total cost) and time of the net-order and pin-order alternatives as size grows | `scaling.tsv`, `scaling.png`, `scaling_cost.png` |
+| - | The machine the timings were measured on | `machine.txt` |
 
 ## The alternatives
 
