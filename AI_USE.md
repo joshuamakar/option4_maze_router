@@ -14,3 +14,17 @@ I tested the final implementation using the provided grading script and passed a
 
 AI was used for guidance, explanation, code review, and supporting utilities rather than generating the core routing algorithm.
 
+
+## 5 December 2026: Claude (Anthropic)
+
+| Date | Tool | What I asked | What I kept |
+|---|---|---|---|
+| 2026-12-05 | Claude | Explain what was left for the final submission | A plan only, no code |
+| 2026-12-05 | Claude | Write the `draw` visualization (support code) | `draw.py` in full, and the six `draw` lines at the top of `main()` in `run.py` |
+| 2026-12-05 | Claude | Explain how rip-up and re-route could work | The idea in words: move the net that failed to the front and route again, print in file order, cap the number of tries. I wrote `route_in_order` and the rip-up loop in `route_all` myself |
+| 2026-12-05 | Claude | Review my rip-up code | Two fixes I typed myself: print the rip-up count and the order to stderr so the graded output stays exact, and print the net names instead of the routes. Also fixed an import line my editor had changed |
+| 2026-12-05 | Claude | Write the alternatives study (support code in `experiments/`) | All of `experiments/`: `common.py` (A* search, net and pin orders, instrumented copy of my routing loop), `run_all.py`, `gen_grids.py`, `README.md`. The results in `experiments/results/` come from running it on my laptop against my `run.py` |
+| 2026-12-05 | Claude | Rewrite `draw.py` and `experiments/` in simpler Python so I can read and explain them | The rewritten files; checked that every output is identical to before |
+| 2026-12-05 | Claude | Make the slide decks from my results | `slides.pdf` and `presentation.pdf`: wording and layout. Every number, plot and picture comes from my own `run.py`, `draw` and experiment runs |
+
+The core algorithm in `run.py` (legal moves, Dijkstra search, traceback, multi-pin trees, rip-up and re-route) is my own code.
