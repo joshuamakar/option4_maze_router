@@ -1,0 +1,273 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 354" width="1456" height="354" font-family="sans-serif">
+<rect x="0" y="0" width="1456" height="354" fill="white"/>
+<text x="30" y="22" font-size="16" font-weight="bold">hidden_style_A.txt: 12 x 9 grid, VIA_COST 2, total WL 52, vias 15, cost 82</text>
+<text x="30" y="62" font-size="14" font-weight="bold">M1 (east-west)</text>
+<rect x="30" y="70" width="312" height="234" fill="#fafafa" stroke="#333" stroke-width="1"/>
+<line x1="30" y1="70" x2="30" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="56" y1="70" x2="56" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="82" y1="70" x2="82" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="108" y1="70" x2="108" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="134" y1="70" x2="134" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="160" y1="70" x2="160" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="186" y1="70" x2="186" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="212" y1="70" x2="212" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="238" y1="70" x2="238" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="264" y1="70" x2="264" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="290" y1="70" x2="290" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="316" y1="70" x2="316" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="342" y1="70" x2="342" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="30" y1="70" x2="342" y2="70" stroke="#ddd" stroke-width="0.5"/>
+<line x1="30" y1="96" x2="342" y2="96" stroke="#ddd" stroke-width="0.5"/>
+<line x1="30" y1="122" x2="342" y2="122" stroke="#ddd" stroke-width="0.5"/>
+<line x1="30" y1="148" x2="342" y2="148" stroke="#ddd" stroke-width="0.5"/>
+<line x1="30" y1="174" x2="342" y2="174" stroke="#ddd" stroke-width="0.5"/>
+<line x1="30" y1="200" x2="342" y2="200" stroke="#ddd" stroke-width="0.5"/>
+<line x1="30" y1="226" x2="342" y2="226" stroke="#ddd" stroke-width="0.5"/>
+<line x1="30" y1="252" x2="342" y2="252" stroke="#ddd" stroke-width="0.5"/>
+<line x1="30" y1="278" x2="342" y2="278" stroke="#ddd" stroke-width="0.5"/>
+<line x1="30" y1="304" x2="342" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<text x="43.0" y="318" font-size="9" text-anchor="middle" fill="#666">0</text>
+<text x="69.0" y="318" font-size="9" text-anchor="middle" fill="#666">1</text>
+<text x="95.0" y="318" font-size="9" text-anchor="middle" fill="#666">2</text>
+<text x="121.0" y="318" font-size="9" text-anchor="middle" fill="#666">3</text>
+<text x="147.0" y="318" font-size="9" text-anchor="middle" fill="#666">4</text>
+<text x="173.0" y="318" font-size="9" text-anchor="middle" fill="#666">5</text>
+<text x="199.0" y="318" font-size="9" text-anchor="middle" fill="#666">6</text>
+<text x="225.0" y="318" font-size="9" text-anchor="middle" fill="#666">7</text>
+<text x="251.0" y="318" font-size="9" text-anchor="middle" fill="#666">8</text>
+<text x="277.0" y="318" font-size="9" text-anchor="middle" fill="#666">9</text>
+<text x="303.0" y="318" font-size="9" text-anchor="middle" fill="#666">10</text>
+<text x="329.0" y="318" font-size="9" text-anchor="middle" fill="#666">11</text>
+<text x="24" y="294.0" font-size="9" text-anchor="end" fill="#666">0</text>
+<text x="24" y="268.0" font-size="9" text-anchor="end" fill="#666">1</text>
+<text x="24" y="242.0" font-size="9" text-anchor="end" fill="#666">2</text>
+<text x="24" y="216.0" font-size="9" text-anchor="end" fill="#666">3</text>
+<text x="24" y="190.0" font-size="9" text-anchor="end" fill="#666">4</text>
+<text x="24" y="164.0" font-size="9" text-anchor="end" fill="#666">5</text>
+<text x="24" y="138.0" font-size="9" text-anchor="end" fill="#666">6</text>
+<text x="24" y="112.0" font-size="9" text-anchor="end" fill="#666">7</text>
+<text x="24" y="86.0" font-size="9" text-anchor="end" fill="#666">8</text>
+<rect x="160" y="226" width="26" height="26" fill="#555" opacity="0.75"/>
+<rect x="160" y="200" width="26" height="26" fill="#555" opacity="0.75"/>
+<rect x="160" y="174" width="26" height="26" fill="#555" opacity="0.75"/>
+<rect x="160" y="148" width="26" height="26" fill="#555" opacity="0.75"/>
+<rect x="160" y="122" width="26" height="26" fill="#555" opacity="0.75"/>
+<rect x="186" y="226" width="26" height="26" fill="#555" opacity="0.75"/>
+<rect x="186" y="200" width="26" height="26" fill="#555" opacity="0.75"/>
+<rect x="186" y="174" width="26" height="26" fill="#555" opacity="0.75"/>
+<rect x="186" y="148" width="26" height="26" fill="#555" opacity="0.75"/>
+<rect x="186" y="122" width="26" height="26" fill="#555" opacity="0.75"/>
+<rect x="62.0" y="180.0" width="14" height="14" fill="#e6194b" stroke="black" stroke-width="2.5"><title>via A0 1-2 at 1,4</title></rect>
+<rect x="270.0" y="180.0" width="14" height="14" fill="#e6194b" stroke="black" stroke-width="2.5"><title>via A0 1-2 at 9,4</title></rect>
+<line x1="277.0" y1="187.0" x2="303.0" y2="187.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<line x1="277.0" y1="265.0" x2="251.0" y2="265.0" stroke="#3cb44b" stroke-width="5" stroke-linecap="round"/>
+<line x1="251.0" y1="265.0" x2="225.0" y2="265.0" stroke="#3cb44b" stroke-width="5" stroke-linecap="round"/>
+<line x1="225.0" y1="265.0" x2="199.0" y2="265.0" stroke="#3cb44b" stroke-width="5" stroke-linecap="round"/>
+<line x1="199.0" y1="265.0" x2="173.0" y2="265.0" stroke="#3cb44b" stroke-width="5" stroke-linecap="round"/>
+<line x1="173.0" y1="265.0" x2="147.0" y2="265.0" stroke="#3cb44b" stroke-width="5" stroke-linecap="round"/>
+<line x1="225.0" y1="109.0" x2="251.0" y2="109.0" stroke="#4363d8" stroke-width="5" stroke-linecap="round"/>
+<line x1="251.0" y1="109.0" x2="277.0" y2="109.0" stroke="#4363d8" stroke-width="5" stroke-linecap="round"/>
+<rect x="270.0" y="102.0" width="14" height="14" fill="#4363d8" stroke="black" stroke-width="2.5"><title>via A2 1-2 at 9,7</title></rect>
+<rect x="270.0" y="128.0" width="14" height="14" fill="#4363d8" stroke="black" stroke-width="2.5"><title>via A2 1-2 at 9,6</title></rect>
+<line x1="277.0" y1="135.0" x2="303.0" y2="135.0" stroke="#4363d8" stroke-width="5" stroke-linecap="round"/>
+<line x1="69.0" y1="109.0" x2="95.0" y2="109.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<rect x="88.0" y="102.0" width="14" height="14" fill="#f58231" stroke="black" stroke-width="2.5"><title>via A3 1-2 at 2,7</title></rect>
+<rect x="218.0" y="284.0" width="14" height="14" fill="#f58231" stroke="black" stroke-width="2.5"><title>via A3 1-2 at 7,0</title></rect>
+<line x1="225.0" y1="291.0" x2="199.0" y2="291.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<rect x="218.0" y="180.0" width="14" height="14" fill="#911eb4" stroke="black" stroke-width="2.5"><title>via A4 1-2 at 7,4</title></rect>
+<rect x="166.0" y="284.0" width="14" height="14" fill="#911eb4" stroke="black" stroke-width="2.5"><title>via A4 1-2 at 5,0</title></rect>
+<line x1="173.0" y1="291.0" x2="147.0" y2="291.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="147.0" y1="291.0" x2="121.0" y2="291.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="121.0" y1="291.0" x2="95.0" y2="291.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="95.0" y1="291.0" x2="69.0" y2="291.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="69.0" y1="291.0" x2="43.0" y2="291.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<rect x="218.0" y="76.0" width="14" height="14" fill="#911eb4" stroke="black" stroke-width="2.5"><title>via A4 1-2 at 7,8</title></rect>
+<line x1="225.0" y1="83.0" x2="251.0" y2="83.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="251.0" y1="83.0" x2="277.0" y2="83.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="277.0" y1="83.0" x2="303.0" y2="83.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<circle cx="69.0" cy="187.0" r="8" fill="white" stroke="#e6194b" stroke-width="3"/>
+<text x="69.0" y="190.0" font-size="8" text-anchor="middle">1</text>
+<circle cx="303.0" cy="187.0" r="8" fill="white" stroke="#e6194b" stroke-width="3"/>
+<text x="303.0" y="190.0" font-size="8" text-anchor="middle">2</text>
+<circle cx="277.0" cy="265.0" r="8" fill="white" stroke="#3cb44b" stroke-width="3"/>
+<text x="277.0" y="268.0" font-size="8" text-anchor="middle">1</text>
+<circle cx="147.0" cy="265.0" r="8" fill="white" stroke="#3cb44b" stroke-width="3"/>
+<text x="147.0" y="268.0" font-size="8" text-anchor="middle">2</text>
+<circle cx="225.0" cy="109.0" r="8" fill="white" stroke="#4363d8" stroke-width="3"/>
+<text x="225.0" y="112.0" font-size="8" text-anchor="middle">1</text>
+<circle cx="303.0" cy="135.0" r="8" fill="white" stroke="#4363d8" stroke-width="3"/>
+<text x="303.0" y="138.0" font-size="8" text-anchor="middle">2</text>
+<circle cx="69.0" cy="109.0" r="8" fill="white" stroke="#f58231" stroke-width="3"/>
+<text x="69.0" y="112.0" font-size="8" text-anchor="middle">1</text>
+<circle cx="199.0" cy="291.0" r="8" fill="white" stroke="#f58231" stroke-width="3"/>
+<text x="199.0" y="294.0" font-size="8" text-anchor="middle">2</text>
+<circle cx="225.0" cy="187.0" r="8" fill="white" stroke="#911eb4" stroke-width="3"/>
+<text x="225.0" y="190.0" font-size="8" text-anchor="middle">1</text>
+<circle cx="43.0" cy="291.0" r="8" fill="white" stroke="#911eb4" stroke-width="3"/>
+<text x="43.0" y="294.0" font-size="8" text-anchor="middle">2</text>
+<circle cx="303.0" cy="83.0" r="8" fill="white" stroke="#911eb4" stroke-width="3"/>
+<text x="303.0" y="86.0" font-size="8" text-anchor="middle">3</text>
+<text x="442" y="62" font-size="14" font-weight="bold">M2 (north-south)</text>
+<rect x="442" y="70" width="312" height="234" fill="#fafafa" stroke="#333" stroke-width="1"/>
+<line x1="442" y1="70" x2="442" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="468" y1="70" x2="468" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="494" y1="70" x2="494" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="520" y1="70" x2="520" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="546" y1="70" x2="546" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="572" y1="70" x2="572" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="598" y1="70" x2="598" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="624" y1="70" x2="624" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="650" y1="70" x2="650" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="676" y1="70" x2="676" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="702" y1="70" x2="702" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="728" y1="70" x2="728" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="754" y1="70" x2="754" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="442" y1="70" x2="754" y2="70" stroke="#ddd" stroke-width="0.5"/>
+<line x1="442" y1="96" x2="754" y2="96" stroke="#ddd" stroke-width="0.5"/>
+<line x1="442" y1="122" x2="754" y2="122" stroke="#ddd" stroke-width="0.5"/>
+<line x1="442" y1="148" x2="754" y2="148" stroke="#ddd" stroke-width="0.5"/>
+<line x1="442" y1="174" x2="754" y2="174" stroke="#ddd" stroke-width="0.5"/>
+<line x1="442" y1="200" x2="754" y2="200" stroke="#ddd" stroke-width="0.5"/>
+<line x1="442" y1="226" x2="754" y2="226" stroke="#ddd" stroke-width="0.5"/>
+<line x1="442" y1="252" x2="754" y2="252" stroke="#ddd" stroke-width="0.5"/>
+<line x1="442" y1="278" x2="754" y2="278" stroke="#ddd" stroke-width="0.5"/>
+<line x1="442" y1="304" x2="754" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<text x="455.0" y="318" font-size="9" text-anchor="middle" fill="#666">0</text>
+<text x="481.0" y="318" font-size="9" text-anchor="middle" fill="#666">1</text>
+<text x="507.0" y="318" font-size="9" text-anchor="middle" fill="#666">2</text>
+<text x="533.0" y="318" font-size="9" text-anchor="middle" fill="#666">3</text>
+<text x="559.0" y="318" font-size="9" text-anchor="middle" fill="#666">4</text>
+<text x="585.0" y="318" font-size="9" text-anchor="middle" fill="#666">5</text>
+<text x="611.0" y="318" font-size="9" text-anchor="middle" fill="#666">6</text>
+<text x="637.0" y="318" font-size="9" text-anchor="middle" fill="#666">7</text>
+<text x="663.0" y="318" font-size="9" text-anchor="middle" fill="#666">8</text>
+<text x="689.0" y="318" font-size="9" text-anchor="middle" fill="#666">9</text>
+<text x="715.0" y="318" font-size="9" text-anchor="middle" fill="#666">10</text>
+<text x="741.0" y="318" font-size="9" text-anchor="middle" fill="#666">11</text>
+<text x="436" y="294.0" font-size="9" text-anchor="end" fill="#666">0</text>
+<text x="436" y="268.0" font-size="9" text-anchor="end" fill="#666">1</text>
+<text x="436" y="242.0" font-size="9" text-anchor="end" fill="#666">2</text>
+<text x="436" y="216.0" font-size="9" text-anchor="end" fill="#666">3</text>
+<text x="436" y="190.0" font-size="9" text-anchor="end" fill="#666">4</text>
+<text x="436" y="164.0" font-size="9" text-anchor="end" fill="#666">5</text>
+<text x="436" y="138.0" font-size="9" text-anchor="end" fill="#666">6</text>
+<text x="436" y="112.0" font-size="9" text-anchor="end" fill="#666">7</text>
+<text x="436" y="86.0" font-size="9" text-anchor="end" fill="#666">8</text>
+<rect x="474.0" y="180.0" width="14" height="14" fill="#e6194b" stroke="black" stroke-width="2.5"><title>via A0 1-2 at 1,4</title></rect>
+<line x1="481.0" y1="187.0" x2="481.0" y2="161.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<rect x="474.0" y="154.0" width="14" height="14" fill="#e6194b" stroke="black" stroke-width="2.5"><title>via A0 2-3 at 1,5</title></rect>
+<rect x="682.0" y="154.0" width="14" height="14" fill="#e6194b" stroke="black" stroke-width="2.5"><title>via A0 2-3 at 9,5</title></rect>
+<line x1="689.0" y1="161.0" x2="689.0" y2="187.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<rect x="682.0" y="180.0" width="14" height="14" fill="#e6194b" stroke="black" stroke-width="2.5"><title>via A0 1-2 at 9,4</title></rect>
+<rect x="682.0" y="102.0" width="14" height="14" fill="#4363d8" stroke="black" stroke-width="2.5"><title>via A2 1-2 at 9,7</title></rect>
+<line x1="689.0" y1="109.0" x2="689.0" y2="135.0" stroke="#4363d8" stroke-width="5" stroke-linecap="round"/>
+<rect x="682.0" y="128.0" width="14" height="14" fill="#4363d8" stroke="black" stroke-width="2.5"><title>via A2 1-2 at 9,6</title></rect>
+<rect x="500.0" y="102.0" width="14" height="14" fill="#f58231" stroke="black" stroke-width="2.5"><title>via A3 1-2 at 2,7</title></rect>
+<line x1="507.0" y1="109.0" x2="507.0" y2="135.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<line x1="507.0" y1="135.0" x2="507.0" y2="161.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<line x1="507.0" y1="161.0" x2="507.0" y2="187.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<line x1="507.0" y1="187.0" x2="507.0" y2="213.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<line x1="507.0" y1="213.0" x2="507.0" y2="239.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<rect x="500.0" y="232.0" width="14" height="14" fill="#f58231" stroke="black" stroke-width="2.5"><title>via A3 2-3 at 2,2</title></rect>
+<rect x="630.0" y="232.0" width="14" height="14" fill="#f58231" stroke="black" stroke-width="2.5"><title>via A3 2-3 at 7,2</title></rect>
+<line x1="637.0" y1="239.0" x2="637.0" y2="265.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<line x1="637.0" y1="265.0" x2="637.0" y2="291.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<rect x="630.0" y="284.0" width="14" height="14" fill="#f58231" stroke="black" stroke-width="2.5"><title>via A3 1-2 at 7,0</title></rect>
+<rect x="630.0" y="180.0" width="14" height="14" fill="#911eb4" stroke="black" stroke-width="2.5"><title>via A4 1-2 at 7,4</title></rect>
+<rect x="630.0" y="180.0" width="14" height="14" fill="#911eb4" stroke="black" stroke-width="2.5"><title>via A4 2-3 at 7,4</title></rect>
+<rect x="578.0" y="180.0" width="14" height="14" fill="#911eb4" stroke="black" stroke-width="2.5"><title>via A4 2-3 at 5,4</title></rect>
+<line x1="585.0" y1="187.0" x2="585.0" y2="213.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="585.0" y1="213.0" x2="585.0" y2="239.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="585.0" y1="239.0" x2="585.0" y2="265.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="585.0" y1="265.0" x2="585.0" y2="291.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<rect x="578.0" y="284.0" width="14" height="14" fill="#911eb4" stroke="black" stroke-width="2.5"><title>via A4 1-2 at 5,0</title></rect>
+<line x1="637.0" y1="187.0" x2="637.0" y2="161.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="637.0" y1="161.0" x2="637.0" y2="135.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="637.0" y1="135.0" x2="637.0" y2="109.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="637.0" y1="109.0" x2="637.0" y2="83.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<rect x="630.0" y="76.0" width="14" height="14" fill="#911eb4" stroke="black" stroke-width="2.5"><title>via A4 1-2 at 7,8</title></rect>
+<text x="854" y="62" font-size="14" font-weight="bold">M3 (east-west)</text>
+<rect x="854" y="70" width="312" height="234" fill="#fafafa" stroke="#333" stroke-width="1"/>
+<line x1="854" y1="70" x2="854" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="880" y1="70" x2="880" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="906" y1="70" x2="906" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="932" y1="70" x2="932" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="958" y1="70" x2="958" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="984" y1="70" x2="984" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="1010" y1="70" x2="1010" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="1036" y1="70" x2="1036" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="1062" y1="70" x2="1062" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="1088" y1="70" x2="1088" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="1114" y1="70" x2="1114" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="1140" y1="70" x2="1140" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="1166" y1="70" x2="1166" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<line x1="854" y1="70" x2="1166" y2="70" stroke="#ddd" stroke-width="0.5"/>
+<line x1="854" y1="96" x2="1166" y2="96" stroke="#ddd" stroke-width="0.5"/>
+<line x1="854" y1="122" x2="1166" y2="122" stroke="#ddd" stroke-width="0.5"/>
+<line x1="854" y1="148" x2="1166" y2="148" stroke="#ddd" stroke-width="0.5"/>
+<line x1="854" y1="174" x2="1166" y2="174" stroke="#ddd" stroke-width="0.5"/>
+<line x1="854" y1="200" x2="1166" y2="200" stroke="#ddd" stroke-width="0.5"/>
+<line x1="854" y1="226" x2="1166" y2="226" stroke="#ddd" stroke-width="0.5"/>
+<line x1="854" y1="252" x2="1166" y2="252" stroke="#ddd" stroke-width="0.5"/>
+<line x1="854" y1="278" x2="1166" y2="278" stroke="#ddd" stroke-width="0.5"/>
+<line x1="854" y1="304" x2="1166" y2="304" stroke="#ddd" stroke-width="0.5"/>
+<text x="867.0" y="318" font-size="9" text-anchor="middle" fill="#666">0</text>
+<text x="893.0" y="318" font-size="9" text-anchor="middle" fill="#666">1</text>
+<text x="919.0" y="318" font-size="9" text-anchor="middle" fill="#666">2</text>
+<text x="945.0" y="318" font-size="9" text-anchor="middle" fill="#666">3</text>
+<text x="971.0" y="318" font-size="9" text-anchor="middle" fill="#666">4</text>
+<text x="997.0" y="318" font-size="9" text-anchor="middle" fill="#666">5</text>
+<text x="1023.0" y="318" font-size="9" text-anchor="middle" fill="#666">6</text>
+<text x="1049.0" y="318" font-size="9" text-anchor="middle" fill="#666">7</text>
+<text x="1075.0" y="318" font-size="9" text-anchor="middle" fill="#666">8</text>
+<text x="1101.0" y="318" font-size="9" text-anchor="middle" fill="#666">9</text>
+<text x="1127.0" y="318" font-size="9" text-anchor="middle" fill="#666">10</text>
+<text x="1153.0" y="318" font-size="9" text-anchor="middle" fill="#666">11</text>
+<text x="848" y="294.0" font-size="9" text-anchor="end" fill="#666">0</text>
+<text x="848" y="268.0" font-size="9" text-anchor="end" fill="#666">1</text>
+<text x="848" y="242.0" font-size="9" text-anchor="end" fill="#666">2</text>
+<text x="848" y="216.0" font-size="9" text-anchor="end" fill="#666">3</text>
+<text x="848" y="190.0" font-size="9" text-anchor="end" fill="#666">4</text>
+<text x="848" y="164.0" font-size="9" text-anchor="end" fill="#666">5</text>
+<text x="848" y="138.0" font-size="9" text-anchor="end" fill="#666">6</text>
+<text x="848" y="112.0" font-size="9" text-anchor="end" fill="#666">7</text>
+<text x="848" y="86.0" font-size="9" text-anchor="end" fill="#666">8</text>
+<rect x="886.0" y="154.0" width="14" height="14" fill="#e6194b" stroke="black" stroke-width="2.5"><title>via A0 2-3 at 1,5</title></rect>
+<line x1="893.0" y1="161.0" x2="919.0" y2="161.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<line x1="919.0" y1="161.0" x2="945.0" y2="161.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<line x1="945.0" y1="161.0" x2="971.0" y2="161.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<line x1="971.0" y1="161.0" x2="997.0" y2="161.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<line x1="997.0" y1="161.0" x2="1023.0" y2="161.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<line x1="1023.0" y1="161.0" x2="1049.0" y2="161.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<line x1="1049.0" y1="161.0" x2="1075.0" y2="161.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<line x1="1075.0" y1="161.0" x2="1101.0" y2="161.0" stroke="#e6194b" stroke-width="5" stroke-linecap="round"/>
+<rect x="1094.0" y="154.0" width="14" height="14" fill="#e6194b" stroke="black" stroke-width="2.5"><title>via A0 2-3 at 9,5</title></rect>
+<rect x="912.0" y="232.0" width="14" height="14" fill="#f58231" stroke="black" stroke-width="2.5"><title>via A3 2-3 at 2,2</title></rect>
+<line x1="919.0" y1="239.0" x2="945.0" y2="239.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<line x1="945.0" y1="239.0" x2="971.0" y2="239.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<line x1="971.0" y1="239.0" x2="997.0" y2="239.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<line x1="997.0" y1="239.0" x2="1023.0" y2="239.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<line x1="1023.0" y1="239.0" x2="1049.0" y2="239.0" stroke="#f58231" stroke-width="5" stroke-linecap="round"/>
+<rect x="1042.0" y="232.0" width="14" height="14" fill="#f58231" stroke="black" stroke-width="2.5"><title>via A3 2-3 at 7,2</title></rect>
+<rect x="1042.0" y="180.0" width="14" height="14" fill="#911eb4" stroke="black" stroke-width="2.5"><title>via A4 2-3 at 7,4</title></rect>
+<line x1="1049.0" y1="187.0" x2="1023.0" y2="187.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="1023.0" y1="187.0" x2="997.0" y2="187.0" stroke="#911eb4" stroke-width="5" stroke-linecap="round"/>
+<rect x="990.0" y="180.0" width="14" height="14" fill="#911eb4" stroke="black" stroke-width="2.5"><title>via A4 2-3 at 5,4</title></rect>
+<text x="1236" y="62" font-size="14" font-weight="bold">Nets</text>
+<rect x="1236" y="70" width="14" height="14" fill="#e6194b"/>
+<text x="1256" y="82" font-size="12">A0 : 2 pins, WL 11, vias 4</text>
+<rect x="1236" y="90" width="14" height="14" fill="#3cb44b"/>
+<text x="1256" y="102" font-size="12">A1 : 2 pins, WL 5, vias 0</text>
+<rect x="1236" y="110" width="14" height="14" fill="#4363d8"/>
+<text x="1256" y="122" font-size="12">A2 : 2 pins, WL 4, vias 2</text>
+<rect x="1236" y="130" width="14" height="14" fill="#f58231"/>
+<text x="1256" y="142" font-size="12">A3 : 2 pins, WL 14, vias 4</text>
+<rect x="1236" y="150" width="14" height="14" fill="#911eb4"/>
+<text x="1256" y="162" font-size="12">A4 : 3 pins, WL 18, vias 5</text>
+<circle cx="1243" cy="190" r="6" fill="white" stroke="black" stroke-width="2"/>
+<text x="1256" y="194" font-size="11">pin (number = join order)</text>
+<rect x="1236" y="204" width="14" height="14" fill="#ccc" stroke="black" stroke-width="2.5"/>
+<text x="1256" y="215" font-size="11">via (shown on both layers)</text>
+<rect x="1236" y="226" width="14" height="14" fill="#555" opacity="0.75"/>
+<text x="1256" y="237" font-size="11">block</text>
+</svg>

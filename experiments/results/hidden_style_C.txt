@@ -1,0 +1,11 @@
+# made by experiments/hidden_style.py: 22 x 12, wall with two gaps
+.grid 22 12
+.via_cost 2
+.block * 10 0 11 1
+.block * 10 4 11 7
+.block * 10 10 11 11
+.net C0 1 4 14 7
+.net C1 7 7 19 3
+.net C2 1 7 19 9
+.net C3 0 11 16 9
+.net C4 3 5 0 0

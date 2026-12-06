@@ -28,3 +28,4 @@ AI was used for guidance, explanation, code review, and supporting utilities rat
 | 2026-12-05 | Claude | Make the slide decks from my results | `slides.pdf` and `presentation.pdf`: wording and layout. Every number, plot and picture comes from my own `run.py`, `draw` and experiment runs |
 
 The core algorithm in `run.py` (legal moves, Dijkstra search, traceback, multi-pin trees, rip-up and re-route) is my own code.
+| 2026-12-06 | Claude | Shorten the presentation to 5 minutes; run the released hidden tests; add the results to both decks; build grids like the hidden cases | New `presentation.pdf` and slide 18 of `slides.pdf`; `experiments/hidden_style.py`; the hidden-test outputs and pictures in `experiments/results/hidden/` |

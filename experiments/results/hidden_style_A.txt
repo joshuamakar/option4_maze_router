@@ -1,0 +1,9 @@
+# made by experiments/hidden_style.py: 12 x 9, block on a straight path
+.grid 12 9
+.via_cost 2
+.block 1 5 2 6 6
+.net A0 1 4 10 4
+.net A1 9 1 4 1
+.net A2 7 7 10 6
+.net A3 1 7 6 0
+.net A4 7 4 0 0 10 8

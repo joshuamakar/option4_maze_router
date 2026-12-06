@@ -1,0 +1,4 @@
+case	grid	nets	via_cost	cost	reference	bound	rip_ups	successful_order	identical_to_reference_output
+wall	12x9	7	2	188	188	216.20	18	N3 N7 N2 N1 N6 N5 N4	yes
+dense	20x14	13	3	517	517	594.55	19	N7 N3 N11 N8 N10 N9 N5 N6 N1 N4 N12 N13 N2	yes
+channel	22x12	10	2	290	290	333.50	12	N9 N8 N7 N1 N5 N6 N2 N3 N4 N10	yes

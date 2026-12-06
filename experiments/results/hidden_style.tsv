@@ -1,0 +1,4 @@
+grid	description	nets	cost	WL	vias	rip_ups	legality	time_ms
+A	12 x 9, block on a straight path	5	82	52	15	1	legal	102
+B	20 x 14, 13 nets, via cost 3	13	402	249	51	32	legal	2071
+C	22 x 12, wall with two gaps	5	108	80	14	0	legal	74

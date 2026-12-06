@@ -28,6 +28,7 @@ python3 experiments/gen_grids.py SIZE NETS SEED > grid.txt
 | `common.py` | Instrumented copy of the routing loop with a pluggable search, pin order and net order; the A* search; helpers |
 | `run_all.py` | Runs every experiment and report item, writes tables (TSV), SVGs and plots |
 | `gen_grids.py` | Random grid generator for the scaling experiment |
+| `hidden_style.py` | Builds and routes grids that follow the handout's description of the hidden cases |
 
 ## Experiments and outputs
 
@@ -42,6 +43,7 @@ python3 experiments/gen_grids.py SIZE NETS SEED > grid.txt
 | TIE | Every one of the 720 net orders of `multi.txt`: how many route all nets, with the Lee traceback vs A*'s own parent-pointer paths | `tiebreak_multi_all_orders.tsv` |
 | SCALE | Random N x N grids (N = 10 ... 64, N/3 nets, 3 seeds): effort (labelled points, time) of Dijkstra vs A*, and quality (total cost) and time of the net-order and pin-order alternatives as size grows | `scaling.tsv`, `scaling.png`, `scaling_cost.png` |
 | - | The machine the timings were measured on | `machine.txt` |
+| HIDDEN-STYLE | `python3 experiments/hidden_style.py`: one grid for each hidden case the handout describes (12 x 9 with a block on a straight path; 20 x 14, 13 nets, via cost 3; 22 x 12 split by a wall with two gaps), routed by `run.py`, checked with the grader's DR1-DR3 checker and drawn. These are my own grids, not the hidden files, and have no reference cost | `hidden_style.tsv`, `hidden_style_<A\|B\|C>.txt/.routes/.svg` |
 
 ## The alternatives
 

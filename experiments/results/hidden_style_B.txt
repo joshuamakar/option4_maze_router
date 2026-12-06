@@ -1,0 +1,19 @@
+# made by experiments/hidden_style.py: 20 x 14, 13 nets, via cost 3
+.grid 20 14
+.via_cost 3
+.block 3 4 3 6 4
+.block * 3 9 5 10
+.block 2 9 8 11 9
+.net B0 15 0 12 6
+.net B1 14 4 7 9
+.net B2 10 0 0 0
+.net B3 12 10 6 6
+.net B4 16 3 14 7
+.net B5 11 3 7 12
+.net B6 13 13 17 10 3 2 10 11
+.net B7 16 13 6 4 9 9 16 6
+.net B8 14 10 5 8
+.net B9 0 7 1 4 19 9 18 6
+.net B10 7 0 12 8
+.net B11 13 0 17 8 19 12
+.net B12 0 12 18 2 2 12
